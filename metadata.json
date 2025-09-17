@@ -1,0 +1,5 @@
+{
+  "name": "Webhook Tester",
+  "description": "A free, zero-config, shareable URL that shows webhook traffic in real time and lets you inspect and download payloads as HAR files.",
+  "requestFramePermissions": []
+}
